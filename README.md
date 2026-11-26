@@ -28,4 +28,4 @@ Repositori ini berisi implementasi aplikasi **Celenganku** berbasis Java Swing y
 ---
 
 ## Screenshot Program
-![Tampilan Celenganku](Screenshot/Gambar1.png)
+![Tampilan Celenganku](screenshot/gambar1.png)
